@@ -104,7 +104,7 @@ flowchart LR
 
 ## Verifikasi Integritas (SHA-256) & Windows SmartScreen
 
-Setiap rilis menyertakan checksum **SHA-256** resmi di halaman **[Releases](https://github.com/dhannyjsb/CTM/releases/latest)** dan **[ctm.banuacode.id](https://ctm.banuacode.id)**. Verifikasi file installer via PowerShell:
+Setiap rilis menyertakan checksum **SHA-256** resmi dan tautan **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/4be37ff0a6704bd8310730484caee89dee1a4e04baa99fa7276d8c1a80598cd1)** di halaman **[Releases](https://github.com/dhannyjsb/CTM/releases/latest)** dan **[ctm.banuacode.id](https://ctm.banuacode.id)**. Verifikasi file installer via PowerShell:
 
 ```powershell
 Get-FileHash .\Cloudflare_Tunnel_Manager_1.0.13_x64-setup.exe -Algorithm SHA256
